@@ -1,0 +1,5 @@
+sentence-transformers
+qdrant-client
+ranx
+pandas
+tabulate
